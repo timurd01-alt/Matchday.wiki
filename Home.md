@@ -1,10 +1,13 @@
 # Matchday Wiki
 
-Matchday is a multi-sport prediction and analytics product built around a simple public record: analyze the matchup before it starts, lock the model's pick, then grade that exact pick after the official final result.
+Matchday is a personal analytics hub for **college football** and **men's college
+basketball**, published in the open by [@iamtimurety](https://x.com/iamtimurety).
 
-It combines attributed sports data with Matchday's ratings and probability models to produce matchup forecasts, projected margins, rankings, tournament views, and performance tracking. Model outputs are estimates, not official league information or betting advice.
+It exists so the method and the record can be checked by anyone. It is one person's
+analysis and opinion — not a service, not a tipster, and not advice.
 
-Matchday is deliberately not an ESPN-style live-score service. In-progress games remain **Result pending** until a provider supplies a final result suitable for grading.
+Matchday is deliberately not an ESPN-style live-score service. In-progress games remain
+**Result pending** until a provider supplies a final result suitable for grading.
 
 ## Start here
 
@@ -17,10 +20,19 @@ Matchday is deliberately not an ESPN-style live-score service. In-progress games
 
 ## Current public coverage
 
-The public pipeline covers the World Cup, Champions League, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, NFL, NCAA football, NBA, NCAA men's basketball, and MLB. NHL is excluded while provider access remains unresolved. Availability still varies by provider, season, and subscription tier; unavailable fields remain blank rather than being fabricated.
+Two competitions: NCAA football and NCAA men's basketball. Everything else was removed
+rather than left half-supported. Availability still varies by season and subscription
+tier; unavailable fields stay blank rather than being fabricated.
 
-## Official data and Matchday outputs
+## Where the numbers come from
 
-Official scores, schedules, standings, polls, odds, and player data come from attributed providers. Elo ratings, SRS, predictions, projected rankings, title estimates, upset indicators, and related explanations are Matchday-derived outputs.
+Schedules, results and market prices come from providers. **Ratings, rankings and model
+probabilities are not computed by this site** — they are produced by a separate engine
+and read in through a JSON handoff, then rendered here. No external poll contributes to
+a ranking shown on Matchday.
+
+Brackets and poll editions are **projections** until real selection and championship
+results exist, and are labelled that way. A ranking published for a season that has not
+started describes the previous completed season, and says so in its own note.
 
 For the code and issue tracker, visit the [Matchday repository](https://github.com/timurd01-alt/Matchday).
